@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "visual",
+  "version": "${version}",
+  "name": "Visual",
+  "description": "HUD, эффекты и косметика",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.visual.VisualClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
